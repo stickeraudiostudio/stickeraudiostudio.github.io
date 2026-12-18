@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "packs": [
+    { "id": "posadas", "title": "Posadas", "emoji": "🎄", "author": "Sticker Audio Studio", "count": 3, "desc": "Pack de temporada con sonido, aprobado para la comunidad.", "readyPack": "posadas" },
+    { "id": "cumpleanos", "title": "Cumpleaños", "emoji": "🎂", "author": "Sticker Audio Studio", "count": 3, "desc": "Para felicitar con sonido en WhatsApp.", "readyPack": "cumpleanos" },
+    { "id": "memes", "title": "Memes", "emoji": "😂", "author": "Sticker Audio Studio", "count": 3, "desc": "Risas con sonido para tus chats.", "readyPack": "memes" },
+    { "id": "ano-nuevo", "title": "Año Nuevo", "emoji": "🎆", "author": "Sticker Audio Studio", "count": 3, "desc": "Celebra el año nuevo con stickers que suenan.", "readyPack": "anoNuevo" },
+    { "id": "reyes", "title": "Reyes", "emoji": "👑", "author": "Sticker Audio Studio", "count": 3, "desc": "Pack de Reyes con sonido.", "readyPack": "reyes" },
+    { "id": "san-valentin", "title": "San Valentín", "emoji": "💘", "author": "Sticker Audio Studio", "count": 3, "desc": "Stickers con sonido para el 14 de febrero.", "readyPack": "sanValentin" }
+  ]
+}
