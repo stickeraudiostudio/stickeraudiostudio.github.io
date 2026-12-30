@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /audios/
+Disallow: /comunidad/
+Disallow: /guia-voz/
 
 Sitemap: https://stickeraudiostudio.github.io/sitemap.xml
